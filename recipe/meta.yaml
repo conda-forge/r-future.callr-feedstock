@@ -3,7 +3,7 @@
 
 package:
   name: r-future.callr
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 5aa3854384c275edf3a3719e897b72e8c550a676223668c930a00ae468652233
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
